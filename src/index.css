@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+}
+
+@layer components {
+  .golden-gradient {
+    background: linear-gradient(135deg, #FFD700 0%, #DAA520 100%);
+  }
+  
+  .golden-shadow {
+    box-shadow: 0 4px 6px -1px rgba(255, 215, 0, 0.1), 0 2px 4px -1px rgba(255, 215, 0, 0.06);
+  }
+  
+  .golden-card {
+    @apply bg-white rounded-xl shadow-lg border border-gray-100 hover:shadow-xl transition-all duration-300;
+  }
+  
+  .golden-button-primary {
+    @apply bg-golden-yellow hover:bg-golden-yellow-dark text-black font-medium px-6 py-3 rounded-lg transition-all duration-200 shadow-md hover:shadow-lg transform hover:-translate-y-0.5;
+  }
+  
+  .golden-button-secondary {
+    @apply bg-white hover:bg-gray-50 text-golden-yellow border-2 border-golden-yellow font-medium px-6 py-3 rounded-lg transition-all duration-200;
+  }
+  
+  .golden-input {
+    @apply w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-golden-yellow focus:border-transparent transition-all duration-200;
+  }
+}
